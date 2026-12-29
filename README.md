@@ -26,10 +26,12 @@
 - **[Color-Sentry-EV3](https://github.com/Alessio-Falcini/Color-Sentry-EV3)** — Bi-directional client-server system for LEGO EV3 using TCP/IP sockets: the robot streams real-time color readings while a Python/Tkinter desktop GUI displays the data and sends remote motor commands.
 - **[Honeypot-Soc](https://github.com/Alessio-Falcini/Honeypot-Soc)** — Python network monitoring dashboard with real-time traffic analysis, IP tracking and an interactive Streamlit interface for data visualization.
 
-## 🎓 Certifications
+## 🎓 Certifications & Courses
 
 - **ICDL Full Standard** (2026)
 - **Data Analysis with Python** — freeCodeCamp (2024)
+- **PoliCollege 2026** — Politecnico di Milano, *"La struttura nascosta di Internet"* online course (~25h, Prof. Antonio Capone)
+- **NAOv6 humanoid robot block programming course** (20h)
 
 ## 📫 Connect with Me
 
